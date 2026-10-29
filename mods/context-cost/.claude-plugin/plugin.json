@@ -1,1 +1,1 @@
-{ "name": "context-cost", "version": "0.2.0", "description": "Shows context window usage and estimated session cost under the prompt", "types": "./types/index.d.ts" }
+{ "name": "context-cost", "version": "0.3.0", "description": "Shows context window usage and estimated session cost under the prompt", "types": "./types/index.d.ts" }

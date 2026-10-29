@@ -4,12 +4,12 @@ Mods for Claude Code.
 
 ## context-cost
 
-Shows how full the context window is and the estimated session cost, at the
+Shows how full the context window is, total tokens used and the estimated session cost, at the
 bottom right of the prompt in the desktop app (and at the end of the hint line
 in the terminal):
 
 ```
-13%   $2.32
+13%   5.2M tok   $2.32
 ```
 
 ## Install
