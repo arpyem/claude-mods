@@ -1,0 +1,11 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "arpyem" },
+  "plugins": [
+    {
+      "name": "context-cost",
+      "source": "./mods/context-cost",
+      "description": "Shows context window usage and estimated session cost under the prompt"
+    }
+  ]
+}
